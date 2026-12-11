@@ -50,7 +50,9 @@ The agent follows these rules:
 | [`references/listening-moves.md`](skills/grow-coach/references/listening-moves.md) | Working map, say it back, broaden, make distinct, stay with. |
 | [`references/real-point.md`](skills/grow-coach/references/real-point.md) | Find the real issue when it is foggy: focusing, load-bearing hinge, trust dance. |
 | [`references/strategy-coaching.md`](skills/grow-coach/references/strategy-coaching.md) | Goal, challenge, approach: ask until the structure is clear. |
+| [`references/leadership-lens.md`](skills/grow-coach/references/leadership-lens.md) | When the coachee leads others and is stuck: router plus question sets for situate, gauge, exit, and delivery. |
 | [`references/grow-question-bank.md`](skills/grow-coach/references/grow-question-bank.md) | Questions for Goal, Reality, Options, Will, and Transfer. |
+| [`references/skill-map.md`](skills/grow-coach/references/skill-map.md) | Map of the 23 original skills: when to use each, and where it is now. |
 
 The agent loads the reference files only when it needs them. This keeps its context small.
 
@@ -201,7 +203,7 @@ Docs: [Skills](https://docs.cline.bot/customization/skills), [Rules](https://doc
 
 ### Aider
 
-Aider has no skills. It reads files that you add to the chat. The script builds one file from the skill and all the references (about 39 KB, or roughly 10k tokens):
+Aider has no skills. It reads files that you add to the chat. The script builds one file from the skill and all the references (about 51 KB, or roughly 13k tokens):
 
 ```bash
 ./install.sh aider                       # writes ./grow-coach-conventions.md
@@ -232,7 +234,9 @@ grow-coach/
 │       ├── listening-moves.md
 │       ├── real-point.md
 │       ├── strategy-coaching.md
-│       └── grow-question-bank.md
+│       ├── leadership-lens.md
+│       ├── grow-question-bank.md
+│       └── skill-map.md
 ├── .claude-plugin/              # Claude Code plugin and marketplace manifests
 │   ├── plugin.json
 │   └── marketplace.json
@@ -261,7 +265,7 @@ Less certain:
 
 ## Credits and license
 
-- Built on the skills in [grokbot-executive-coach](https://github.com/yanqingcheng/grokbot-executive-coach) by **Yanqing Cheng** (MIT). `grow-coach` consolidates five of her skills into one, rewrites the links, removes platform-specific text, and makes the wording general.
+- Built on the skills in [grokbot-executive-coach](https://github.com/yanqingcheng/grokbot-executive-coach) by **Yanqing Cheng** (MIT). `grow-coach` consolidates her 23 original skills (merged into six local skills) into one, rewrites the links, removes platform-specific text, and makes the wording general.
 - Packaged for many harnesses by **Dmitry Kostyuk** ([@WildH0g](https://github.com/WildH0g)).
 - Source works credited by the original skills (Jon Berger, Eugene Gendlin, CFAR, Bruce Ecker, Malcolm Ocean) are listed in [CREDITS.md](CREDITS.md). None is reproduced.
 

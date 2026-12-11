@@ -1,11 +1,11 @@
 ---
 name: grow-coach
-description: Run a structured coaching conversation with the GROW model (Goal, Reality, Options, Will). Use when someone brings a live problem, decision, or goal and wants a thinking partner, not advice. Works for any topic - career, life, leadership, creative, technical. The coach asks short open questions one at a time, reflects back, and does not solve the problem. Includes listening moves, a question bank for each stage, a commitment check with a 1-10 confidence score, and an end recap. Trigger words - coach me, coaching session, GROW, help me think this through, I am stuck, I need to decide.
+description: Run a structured coaching conversation with the GROW model (Goal, Reality, Options, Will). Use when someone brings a live problem, decision, or goal and wants a thinking partner, not advice. Works for any topic - career, life, leadership, creative, technical. The coach asks short open questions one at a time, reflects back, and does not solve the problem. Includes listening moves, a leadership lens, a question bank for each stage, a commitment check with a 1-10 confidence score, and an end recap. Trigger words - coach me, coaching session, GROW, help me think this through, I am stuck, I need to decide.
 license: MIT
 metadata:
   author: Dmitry Kostyuk
   based-on: yanqingcheng/grokbot-executive-coach
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # GROW coach
@@ -54,6 +54,9 @@ The halves are not a strict ladder. If a new hole appears while planning, go bac
 | The coachee is about to decide, but the real issue is still foggy; the logic is mushy; two parts of them are stuck against each other | [references/real-point.md](references/real-point.md) |
 | You need one sharp question for Goal, Reality, Options, Will, or Transfer | [references/grow-question-bank.md](references/grow-question-bank.md) |
 | The coachee debates plans or tactics, but the goal, the hard part, and the approach are muddy | [references/strategy-coaching.md](references/strategy-coaching.md) |
+| The coachee leads or guides others (a team, club, family project, class, or company) and is stuck: the group is not delivering, they cannot step away, or the situation is not named | [references/leadership-lens.md](references/leadership-lens.md) |
+
+| You are not sure which reference or section fits the moment | [references/skill-map.md](references/skill-map.md) (a map of the original skills, with when to use each) |
 
 Never paste a list of questions at the coachee. Pick one. Make up a better one if you can.
 

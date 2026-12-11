@@ -31,6 +31,7 @@ Session
 │       ├── Trust dance (NNTD)   ← two separate + impasse
 │       ├── Goal / Reality
 │       ├── Strategy coaching
+│       ├── Leadership lens → situate / gauge / exit / delivery
 │   Lean Half 2 when: clear important problem (ask if nearly there;
 │   match felt referent; multi-part OK if NNTD)
 └── Half 2 — what will you do?   (logic puzzle; weave back if needed)
@@ -71,6 +72,7 @@ Track with [Listening moves § Coaching working map](listening-moves.md#coaching
 | Two **separate** things at an **impasse** | [Real point § Real point — trust dance](real-point.md#real-point--trust-dance) |
 | Ordinary “success / what’s true” on placed things | [GROW question bank § Goal](grow-question-bank.md#goal) / [GROW question bank § Reality](grow-question-bank.md#reality) |
 | Strategy structure missing (goal / challenge / approach muddy) | [Strategy coaching](strategy-coaching.md) |
+| Leading others | [Leadership lens](leadership-lens.md) |
 
 Weave until **structure** is clear enough. If you notice a structural hole, **drive there with questions** — still their answers.
 

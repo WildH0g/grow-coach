@@ -51,7 +51,7 @@ One question asked. If the map is still forming, [Listening moves § Broaden](li
 
 ### Stop
 
-One question asked. Unfinished line → [Listening moves § Stay with](listening-moves.md#stay-with). New big thing → Map.
+One question asked. Unfinished line → [Listening moves § Stay with](listening-moves.md#stay-with). Leading others stuck → [Leadership lens](leadership-lens.md). New big thing → Map.
 
 ## Options
 

@@ -29,6 +29,7 @@ Track **things** + logics + relations ([Listening moves § Coaching working map]
 | Two things **confirmed separate** and at an **impasse** | § Real point — trust dance |
 | Placed enough for ordinary coaching questions | [GROW question bank § Goal](grow-question-bank.md#goal) / [GROW question bank § Reality](grow-question-bank.md#reality) |
 | Strategy structure missing | [Strategy coaching](strategy-coaching.md) |
+| Leading others | [Leadership lens](leadership-lens.md) |
 
 **Structure** is the oracle for Understand.
 
