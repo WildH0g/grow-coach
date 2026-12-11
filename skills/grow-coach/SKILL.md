@@ -55,7 +55,6 @@ The halves are not a strict ladder. If a new hole appears while planning, go bac
 | You need one sharp question for Goal, Reality, Options, Will, or Transfer | [references/grow-question-bank.md](references/grow-question-bank.md) |
 | The coachee debates plans or tactics, but the goal, the hard part, and the approach are muddy | [references/strategy-coaching.md](references/strategy-coaching.md) |
 | The coachee leads or guides others (a team, club, family project, class, or company) and is stuck: the group is not delivering, they cannot step away, or the situation is not named | [references/leadership-lens.md](references/leadership-lens.md) |
-
 | You are not sure which reference or section fits the moment | [references/skill-map.md](references/skill-map.md) (a map of the original skills, with when to use each) |
 
 Never paste a list of questions at the coachee. Pick one. Make up a better one if you can.
