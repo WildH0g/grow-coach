@@ -53,8 +53,29 @@ The agent follows these rules:
 | [`references/leadership-lens.md`](skills/grow-coach/references/leadership-lens.md) | When the coachee leads others and is stuck: router plus question sets for situate, gauge, exit, and delivery. |
 | [`references/grow-question-bank.md`](skills/grow-coach/references/grow-question-bank.md) | Questions for Goal, Reality, Options, Will, and Transfer. |
 | [`references/skill-map.md`](skills/grow-coach/references/skill-map.md) | Map of the 23 original skills: when to use each, and where it is now. |
+| [`references/will-and-follow-through.md`](skills/grow-coach/references/will-and-follow-through.md) | Commitment research: if-then plans, WOOP, accountability, follow-up. |
+| [`references/pitfalls-and-scope.md`](skills/grow-coach/references/pitfalls-and-scope.md) | Best practices, pitfalls and fixes, scope and safety limits. |
+| [`references/session-prep-and-cycles.md`](skills/grow-coach/references/session-prep-and-cycles.md) | Prepare a session, plan a coaching cycle, audit a plan, write a recap. |
+| [`references/grow-background.md`](skills/grow-coach/references/grow-background.md) | Where GROW comes from, when it fits, when it does not. |
+| [`references/coaching-models.md`](skills/grow-coach/references/coaching-models.md) | Other models side by side, and coach, mentor, or consultant roles. |
+| [`references/choosing-a-method.md`](skills/grow-coach/references/choosing-a-method.md) | Match a challenge to a method. A four-step protocol. Credentials. |
+| [`references/evidence.md`](skills/grow-coach/references/evidence.md) | What meta-analyses say, with figures checked at the source. |
+| [`references/examples.md`](skills/grow-coach/references/examples.md) | Worked examples in career, technical, community, and mentor-mode cases. |
+| [`references/sources.md`](skills/grow-coach/references/sources.md) | Short source list, claims left out, and the GROW™ trademark notice. |
 
 The agent loads the reference files only when it needs them. This keeps its context small.
+
+## Research-backed
+
+Version 1.2.0 adds researched reference notes. They are written in new words from published sources, not copied.
+
+- **Figures are checked.** Effect sizes (for example, if-then plans d = .65 in 94 tests, and workplace coaching in five meta-analyses) were read in the papers or their abstracts. Where a figure could not be checked at a primary source, the text says "reported", or the claim is left out. Some figures are corrected against popular summaries. For example, Wang et al. (2022) found integrative coaching ahead of single-method coaching, but not by a statistically significant margin.
+- **Claims left out on purpose** are listed in [SOURCES.md](SOURCES.md#claims-left-out-on-purpose).
+- **Every link was checked** on 11 December 2026. Dead links are dropped and listed.
+- **Full bibliography:** [SOURCES.md](SOURCES.md). It includes the Works cited from research compiled by Dmitry Kostyuk. The compact version that ships in the skill is [references/sources.md](skills/grow-coach/references/sources.md).
+- **Credits and licences:** [CREDITS.md](CREDITS.md) and [NOTICE](NOTICE). Three skills are folded in as sources of ideas: `apply-grow-coaching` by Jeffrey Tse (MIT), `coaching-models` by Andrew Luxem (MIT), and `coaching-frameworks` by Muvon (Apache-2.0).
+
+> **Trademark.** GROW™ is a trademark of Performance Consultants. This project is independent and is not endorsed by Performance Consultants. It describes the widely published Goal-Reality-Options-Will structure with attribution, and it claims no licence to the GROW™ name or materials. Performance Consultants say that using the original GROW™ model and its copyrighted materials needs a licence from them. See their [guide](https://www.performanceconsultants.com/resources/the-grow-model/).
 
 ## Install
 
@@ -229,6 +250,8 @@ grow-coach/
 ├── skills/grow-coach/           # the skill (this folder is what you install)
 │   ├── SKILL.md
 │   ├── LICENSE
+│   ├── NOTICE
+│   ├── licenses/Apache-2.0.txt
 │   └── references/
 │       ├── session-flow.md
 │       ├── listening-moves.md
@@ -236,7 +259,16 @@ grow-coach/
 │       ├── strategy-coaching.md
 │       ├── leadership-lens.md
 │       ├── grow-question-bank.md
-│       └── skill-map.md
+│       ├── skill-map.md
+│       ├── will-and-follow-through.md
+│       ├── pitfalls-and-scope.md
+│       ├── session-prep-and-cycles.md
+│       ├── grow-background.md
+│       ├── coaching-models.md
+│       ├── choosing-a-method.md
+│       ├── evidence.md
+│       ├── examples.md
+│       └── sources.md
 ├── .claude-plugin/              # Claude Code plugin and marketplace manifests
 │   ├── plugin.json
 │   └── marketplace.json
@@ -247,6 +279,9 @@ grow-coach/
 ├── install.sh                   # install into a chosen harness
 ├── Makefile                     # make validate | zip | lint
 ├── CREDITS.md
+├── SOURCES.md                   # full bibliography, dropped links, claims left out
+├── NOTICE
+├── licenses/Apache-2.0.txt
 ├── LICENSE
 └── README.md
 ```
@@ -266,7 +301,9 @@ Less certain:
 ## Credits and license
 
 - Built on the skills in [grokbot-executive-coach](https://github.com/yanqingcheng/grokbot-executive-coach) by **Yanqing Cheng** (MIT). `grow-coach` consolidates her 23 original skills (merged into six local skills) into one, rewrites the links, removes platform-specific text, and makes the wording general.
+- Version 1.2.0 folds in ideas from three more skills, each credited and licensed in [CREDITS.md](CREDITS.md): Jeffrey Tse (MIT), Andrew Luxem (MIT), and Muvon (Apache-2.0).
 - Packaged for many harnesses by **Dmitry Kostyuk** ([@WildH0g](https://github.com/WildH0g)).
+- GROW™ is a trademark of Performance Consultants. This project is independent and not endorsed by them. See the notice above and in [CREDITS.md](CREDITS.md).
 - Source works credited by the original skills (Jon Berger, Eugene Gendlin, CFAR, Bruce Ecker, Malcolm Ocean) are listed in [CREDITS.md](CREDITS.md). None is reproduced.
 
-Licensed under the [MIT License](LICENSE). Copyright (c) 2026 Yanqing Cheng and Dmitry Kostyuk.
+Licensed under the [MIT License](LICENSE). Copyright (c) 2026 Yanqing Cheng and Dmitry Kostyuk. Material derived from Apache-2.0 sources is noted in [NOTICE](NOTICE).

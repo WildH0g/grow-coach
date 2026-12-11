@@ -1,6 +1,6 @@
 # GROW question bank
 
-> Part of [grow-coach](../SKILL.md). Adapted from [grokbot-executive-coach](https://github.com/yanqingcheng/grokbot-executive-coach) by Yanqing Cheng (MIT). See [CREDITS.md](https://github.com/WildH0g/grow-coach/blob/main/CREDITS.md).
+> Part of [grow-coach](../SKILL.md). Adapted from [grokbot-executive-coach](https://github.com/yanqingcheng/grokbot-executive-coach) by Yanqing Cheng (MIT). Extra questions in version 1.2.0 come from published GROW guides, and from the skills credited in [CREDITS.md](https://github.com/WildH0g/grow-coach/blob/main/CREDITS.md) (MIT and Apache-2.0).
 
 One question bank per GROW-style stage — **Goal → Reality → Options → Will → Transfer**. GROW is only a pacing label here; in [Session flow](session-flow.md) the stages are woven, not a one-way ladder (Half 1 = Goal/Reality, Half 2 = Options/Will/Transfer).
 
@@ -26,6 +26,12 @@ One question bank per GROW-style stage — **Goal → Reality → Options → Wi
 - What’s most important to you here?
 - What are you aiming for in the next stretch?
 - How will you know you’ve got there?
+- What would you like to get out of this conversation?
+- What would a good outcome of the next 30 minutes look like?
+- By the end of our time, what do you want to have clarity on, or decided?
+- Which part of this is within your control?
+- What do you want? (Short and plain. Then wait.)
+- Vague goal ("I want to talk about it")? Ask: "What would feel resolved, specifically?"
 
 ### Stop
 
@@ -48,6 +54,12 @@ One question asked. If the map is still forming, [Listening moves § Broaden](li
 - What's getting in the way?
 - If you zoom out, what else is true?
 - What evidence are you using — and what might you be missing?
+- What have you observed, and what are you assuming? (Keep facts and guesses apart.)
+- What would a neutral observer say?
+- How would the other people involved describe it?
+- What might you not be seeing that matters?
+- If nothing changes, what does this look like in six months?
+- On a scale of 1 to 10, how much of this is within your control?
 
 ### Stop
 
@@ -85,6 +97,16 @@ Wrong aim is worse than wrong wording. Name the edge in the question when it hel
 - What's the smallest useful move?
 - What are the risks — and for whom?
 - Which of these could you live with?
+- What would you try if one of your current limits changed?
+- What would someone you respect do here?
+- What could you ask for, and from whom? (Support, time, information.)
+- What did your earlier attempts teach you?
+- Which option is easiest to test? Which gives you useful evidence soonest?
+
+**Compare (only after three to five options, and after "What else?" at least twice)**
+- Which feels most promising?
+- What are the trade-offs between these?
+- Which would you be most willing to commit to?
 
 ### Stop
 
@@ -103,6 +125,13 @@ One question asked. When they're ready to commit, open § Will.
 - What would move that up one point?
 - What might get in the way — and what will you do then?
 - Who needs to know?
+- What is the main obstacle — in you, not in others?
+- If that happens, then what will you do? (Let them write the if-then in their words.)
+- What would tell us to change the plan?
+- How will you hold yourself accountable?
+- Confidence below 7? "What is the number telling us?" or "What would make it a 7?" Then shrink or change the action.
+- What support do you need from me? (Name it. Do not assume.)
+- Next session, open with: "You said you would do X. How did it go?" Then: "What made it work?" or "What got in the way?"
 
 ### Stop
 
@@ -121,6 +150,7 @@ One question asked. End on *their* stated action, not yours. If emotion or motiv
 - How will you remind yourself of this?
 - What will you write down so you can steer when you're not in the room?
 - When should we check how this went?
+- What was most useful for you?
 
 ### Stop
 

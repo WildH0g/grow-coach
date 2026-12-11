@@ -38,6 +38,22 @@ Start a coaching conversation with [Session flow](session-flow.md). It is the de
 | [`leadership-questions-exit`](https://github.com/yanqingcheng/grokbot-executive-coach/tree/main/skills/leadership-questions-exit) | Success only happens when they’re present — or they can’t step away. | [leadership-lens.md#leadership-questions--exit](leadership-lens.md#leadership-questions--exit) |
 | [`leadership-questions-delivery`](https://github.com/yanqingcheng/grokbot-executive-coach/tree/main/skills/leadership-questions-delivery) | People agreed to work and it still isn’t happening — instinct is to push harder or take the wheel. | [leadership-lens.md#leadership-questions--delivery](leadership-lens.md#leadership-questions--delivery) |
 
+## Researched references added in 1.2.0
+
+These are not part of the 23 original skills. Open them on demand.
+
+| Reference | Open when |
+|-----------|-----------|
+| [will-and-follow-through.md](will-and-follow-through.md) | The Will stage is soft, or you plan a follow-up. |
+| [pitfalls-and-scope.md](pitfalls-and-scope.md) | A session feels off, or a topic may be outside coaching. |
+| [session-prep-and-cycles.md](session-prep-and-cycles.md) | You prepare a conversation, plan several sessions, audit a plan, or write a recap. |
+| [grow-background.md](grow-background.md) | You need the history of GROW, or to decide if GROW fits. |
+| [coaching-models.md](coaching-models.md) | You compare other models, or name the role: coach, mentor, consultant. |
+| [choosing-a-method.md](choosing-a-method.md) | The coachee asks what method, book, or ritual to try. |
+| [evidence.md](evidence.md) | The coachee asks if coaching works, or about format and session count. |
+| [examples.md](examples.md) | You want worked examples in several domains. |
+| [sources.md](sources.md) | You need sources, claims left out, or the GROW™ trademark notice. |
+
 ## Credits
 
 See [CREDITS.md](https://github.com/WildH0g/grow-coach/blob/main/CREDITS.md). Optional background reading is listed there. It is not required to run the skill.

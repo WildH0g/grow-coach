@@ -129,7 +129,7 @@ case "$target" in
       echo "<!-- Links between files point to the sections below. -->"
       echo
       awk '/^---$/ && n < 2 { n++; next } n >= 2' "$skill_src/SKILL.md"
-      for f in session-flow listening-moves real-point strategy-coaching leadership-lens grow-question-bank skill-map; do
+      for f in session-flow listening-moves real-point strategy-coaching leadership-lens grow-question-bank skill-map will-and-follow-through pitfalls-and-scope session-prep-and-cycles grow-background coaching-models choosing-a-method evidence examples sources; do
         echo
         echo "<!-- reference: $f.md -->"
         cat "$skill_src/references/$f.md"

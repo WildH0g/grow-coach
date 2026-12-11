@@ -1,0 +1,31 @@
+grow-coach
+Copyright (c) 2026 Yanqing Cheng and Dmitry Kostyuk. MIT License (see LICENSE).
+
+This product includes ideas and structure derived from the following works.
+
+1. coaching-frameworks (skill), from Muvon/octomind-tap, branch master
+   https://github.com/Muvon/octomind-tap/tree/master/skills/coaching-frameworks
+   Licensed under the Apache License, Version 2.0 (see licenses/Apache-2.0.txt).
+   The upstream repository carries the licence text but names no copyright holder in it. The skill is by Muvon.
+   Changes made in grow-coach (this is the statement of changes required by section 4(b) of the licence):
+   - The text was not copied. It was summarised and rewritten in new words.
+   - Its content was split across several new reference files: will-and-follow-through.md (if-then plans, WOOP, accountability, commitment check),
+     pitfalls-and-scope.md (pitfalls, scope and safety, AI honesty), grow-question-bank.md (extra questions), and examples.md (new examples in other domains).
+   - Its worked examples were replaced by new examples.
+   - Platform-specific text (Octomind rules, domains, composition settings) was removed.
+   - Figures were re-checked at the primary papers. One claim was not carried over (see SOURCES.md).
+
+2. apply-grow-coaching (skill), from jeffreytse/grimoire-core
+   https://github.com/jeffreytse/grimoire-core/tree/main/skills/business/leadership/skills/apply-grow-coaching
+   MIT License, Copyright (c) 2026 Jeffrey Tse. The full notice is in CREDITS.md.
+   Not carried over: the Google Project Oxygen, McKinsey, and company-adoption claims (not verifiable; see SOURCES.md).
+
+3. coaching-models (skill), from andrewluxem/coaching-models
+   https://github.com/andrewluxem/coaching-models/tree/main/skills/coaching-models
+   MIT License, Copyright (c) 2026 Andrew Luxem. The full notice is in CREDITS.md.
+
+4. grokbot-executive-coach, by Yanqing Cheng
+   https://github.com/yanqingcheng/grokbot-executive-coach
+   MIT License, Copyright (c) 2026 Yanqing Cheng. See LICENSE and CREDITS.md.
+
+Trademark: GROW(TM) is a trademark of Performance Consultants. This project is independent and is not endorsed by Performance Consultants.

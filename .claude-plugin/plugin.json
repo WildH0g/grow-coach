@@ -1,7 +1,7 @@
 {
   "name": "grow-coach",
   "displayName": "GROW Coach",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "A coaching skill built on the GROW model. Asks short open questions, gives no advice, and ends with a commitment check and a recap.",
   "author": {
     "name": "Dmitry Kostyuk",
