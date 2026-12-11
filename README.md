@@ -1,10 +1,41 @@
 # grow-coach
 
-A coaching skill for AI agents. It runs a structured coaching conversation with the **GROW model**: **G**oal, **R**eality, **O**ptions, **W**ill (the way forward).
+[![Release](https://img.shields.io/github/v/release/WildH0g/grow-coach)](https://github.com/WildH0g/grow-coach/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-6f42c1)](https://agentskills.io/specification)
 
-The agent acts as a coach, not as an adviser. It asks short, open questions, one at a time. You find the answers.
+A coaching skill for AI agents. It turns a general-purpose AI assistant into a **thinking partner** that uses the **GROW model**: **G**oal, **R**eality, **O**ptions, **W**ill (the way forward).
+
+## Why this skill
+
+Most assistants answer a problem with advice. Advice is fast, but the person does not own it, and they often do not act on it. A coach does the opposite: it asks short, open questions, one at a time, and helps the person find their own answer and commit to a next step.
+
+`grow-coach` gives an agent that coaching discipline:
+
+- **It does not solve the problem for you.** It gives no advice unless you ask for it. Then it offers a clearly labeled "mentor mode" view on one point, and goes back to coaching.
+- **It follows a clear shape.** Goal, Reality, Options, Will, with listening moves that find the real issue before any plan.
+- **It ends with a commitment.** What exactly, by when, how sure (1 to 10), what could stop you, who will know, and an if-then plan for the main obstacle. Then a short recap in your own words.
+- **It knows its limits.** It flags low confidence, and it stops and points to real help for crisis, health, or discipline topics.
+- **It is small where it matters.** The core `SKILL.md` is about 1,950 tokens. The 16 reference files load only when a situation needs them.
+- **It cites its sources.** Each method, model, and figure names its source at the point of use.
 
 It works for any topic: career, life, leadership, creative work, technical problems. It is built to the open [Agent Skills](https://agentskills.io/specification) format (one `SKILL.md` and some reference files). Many agent harnesses read this format. For the others, this repo has small adapters.
+
+## Quick start
+
+1. Install the skill for your harness. See [Install](#install). The shortest way for Claude Code:
+
+   ```bash
+   git clone https://github.com/WildH0g/grow-coach.git
+   cd grow-coach
+   ./install.sh claude
+   ```
+
+2. Start a conversation with a coaching request, for example:
+
+   > Coach me. I need to decide whether to change jobs, and I keep going round in circles.
+
+3. Answer the questions. At the end, the coach gives a recap and asks before it saves anything.
 
 ## The coaching stance
 
@@ -61,13 +92,13 @@ The agent follows these rules:
 | [`references/choosing-a-method.md`](skills/grow-coach/references/choosing-a-method.md) | Match a challenge to a method. A four-step protocol. Credentials. |
 | [`references/evidence.md`](skills/grow-coach/references/evidence.md) | What meta-analyses say, with figures checked at the source. |
 | [`references/examples.md`](skills/grow-coach/references/examples.md) | Worked examples in career, technical, community, and mentor-mode cases. |
-| [`references/sources.md`](skills/grow-coach/references/sources.md) | Short source list, claims left out, and the GROW™ trademark notice. |
+| [`references/sources.md`](skills/grow-coach/references/sources.md) | Numbered list of cited works (S1 to S61) with links, further reading, claims left out, and the GROW™ trademark notice. |
 
 The agent loads the reference files only when it needs them. This keeps its context small.
 
 ## Research-backed
 
-Version 1.2.0 adds researched reference notes. They are written in new words from published sources, not copied.
+Version 1.2.0 added researched reference notes. They are written in new words from published sources, not copied. Version 1.3.0 adds a citation at the point of each claim: the author, the year, the title, and a number that links to the entry in [references/sources.md](skills/grow-coach/references/sources.md).
 
 - **Figures are checked.** Effect sizes (for example, if-then plans d = .65 in 94 tests, and workplace coaching in five meta-analyses) were read in the papers or their abstracts. Where a figure could not be checked at a primary source, the text says "reported", or the claim is left out. Some figures are corrected against popular summaries. For example, Wang et al. (2022) found integrative coaching ahead of single-method coaching, but not by a statistically significant margin.
 - **Claims left out on purpose** are listed in [SOURCES.md](SOURCES.md#claims-left-out-on-purpose).
@@ -76,6 +107,10 @@ Version 1.2.0 adds researched reference notes. They are written in new words fro
 - **Credits and licences:** [CREDITS.md](CREDITS.md) and [NOTICE](NOTICE). Three skills are folded in as sources of ideas: `apply-grow-coaching` by Jeffrey Tse (MIT), `coaching-models` by Andrew Luxem (MIT), and `coaching-frameworks` by Muvon (Apache-2.0).
 
 > **Trademark.** GROW™ is a trademark of Performance Consultants. This project is independent and is not endorsed by Performance Consultants. It describes the widely published Goal-Reality-Options-Will structure with attribution, and it claims no licence to the GROW™ name or materials. Performance Consultants say that using the original GROW™ model and its copyrighted materials needs a licence from them. See their [guide](https://www.performanceconsultants.com/resources/the-grow-model/).
+
+## Example sessions
+
+Three simulated sessions are in [`examples/`](examples/README.md): a career decision, a stuck team lead, and a coachee who demands advice. They show the checks for one question at a time, no advice outside mentor mode, the full commitment check, low confidence, and the recap.
 
 ## Install
 
@@ -224,7 +259,7 @@ Docs: [Skills](https://docs.cline.bot/customization/skills), [Rules](https://doc
 
 ### Aider
 
-Aider has no skills. It reads files that you add to the chat. The script builds one file from the skill and all the references (about 51 KB, or roughly 13k tokens):
+Aider has no skills. It reads files that you add to the chat. The script builds one file from the skill and all the references (about 118 KB, or roughly 30,000 tokens, so it uses a large part of the context):
 
 ```bash
 ./install.sh aider                       # writes ./grow-coach-conventions.md
@@ -242,6 +277,32 @@ Give the agent the repo URL (`https://github.com/WildH0g/grow-coach`) or the `sk
 ### Any other harness
 
 If it supports Agent Skills, copy `skills/grow-coach/` to its skills folder (often `.agents/skills/`). If it only supports plain instructions, copy the text of `skills/grow-coach/SKILL.md` and its `references/` into your instructions or custom prompt.
+
+## Size of each file
+
+Tokens are counted with the `tiktoken` encodings `o200k_base` and `cl100k_base`. Other models count differently, so read the numbers as a guide. Only `SKILL.md` loads at the start. A reference loads only when the router table in `SKILL.md` points to it.
+
+| File | Words | Tokens (o200k_base) | Tokens (cl100k_base) |
+|------|------:|------:|------:|
+| `SKILL.md` (core) | 1,238 | 1,948 | 1,951 |
+| `references/choosing-a-method.md` | 917 | 1,605 | 1,624 |
+| `references/coaching-models.md` | 854 | 1,567 | 1,587 |
+| `references/evidence.md` | 843 | 1,511 | 1,521 |
+| `references/examples.md` | 849 | 1,190 | 1,194 |
+| `references/grow-background.md` | 663 | 1,076 | 1,083 |
+| `references/grow-question-bank.md` | 1,349 | 1,874 | 1,881 |
+| `references/leadership-lens.md` | 548 | 858 | 859 |
+| `references/listening-moves.md` | 1,262 | 1,851 | 1,854 |
+| `references/pitfalls-and-scope.md` | 812 | 1,156 | 1,158 |
+| `references/real-point.md` | 1,333 | 2,268 | 2,262 |
+| `references/session-flow.md` | 1,297 | 2,168 | 2,149 |
+| `references/session-prep-and-cycles.md` | 989 | 1,422 | 1,429 |
+| `references/skill-map.md` | 762 | 2,273 | 2,251 |
+| `references/sources.md` | 2,187 | 5,395 | 5,457 |
+| `references/strategy-coaching.md` | 640 | 976 | 988 |
+| `references/will-and-follow-through.md` | 821 | 1,247 | 1,254 |
+| **All files** | 17,364 | 30,385 | 30,502 |
+| **All references** | | 28,437 | 28,551 |
 
 ## Repository structure
 
@@ -273,8 +334,9 @@ grow-coach/
 │   ├── plugin.json
 │   └── marketplace.json
 ├── adapters/                    # small pointer templates used by install.sh
+├── examples/                    # three simulated coaching sessions (career, team lead, advice demand)
 ├── scripts/
-│   ├── validate.sh              # checks the skill against the Agent Skills format
+│   ├── validate.sh              # checks the Agent Skills format, links, and citations
 │   └── build-zip.sh             # builds dist/grow-coach.zip for Claude.ai
 ├── install.sh                   # install into a chosen harness
 ├── Makefile                     # make validate | zip | lint

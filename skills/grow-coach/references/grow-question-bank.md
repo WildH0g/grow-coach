@@ -121,7 +121,7 @@ One question asked. When they're ready to commit, open § Will.
 - **What are you going to do about that?**
 - When will you start?
 - How will you know it's done?
-- How committed are you, 1–10?
+- How sure are you that you will do it, 1 to 10?
 - What would move that up one point?
 - What might get in the way — and what will you do then?
 - Who needs to know?
@@ -135,7 +135,7 @@ One question asked. When they're ready to commit, open § Will.
 
 ### Stop
 
-One question asked. End on *their* stated action, not yours. If emotion or motivation is the real blocker, prefer an honest **amend** (or weave Half 1) over a fake commitment. For close/learnt, open § Transfer.
+One question asked. End on *their* stated action, not yours. If emotion or motivation is the real blocker, prefer an honest **amend** (or weave Half 1) over a fake commitment. For close/learned, open § Transfer.
 
 ## Transfer
 
@@ -143,7 +143,7 @@ One question asked. End on *their* stated action, not yours. If emotion or motiv
 
 ### Pick from
 
-- What have you learnt?
+- What have you learned?
 - What will you do differently?
 - What shifted for you in this conversation?
 - What support do you need (not: what should I do for you)?

@@ -1,6 +1,6 @@
 # Session prep, coaching cycles, and recaps
 
-> Part of [grow-coach](../SKILL.md). Adapted in new words from the ideas in Andrew Luxem's *coaching-models* skill (MIT) and Jeffrey Tse's *apply-grow-coaching* skill (MIT). See [CREDITS](https://github.com/WildH0g/grow-coach/blob/main/CREDITS.md) and [sources](sources.md).
+> Part of [grow-coach](../SKILL.md). Adapted in new words from the ideas in Andrew Luxem's *coaching-models* skill (MIT) and Jeffrey Tse's *apply-grow-coaching* skill (MIT). See [CREDITS](https://github.com/WildH0g/grow-coach/blob/main/CREDITS.md) ([S60](sources.md#s60), [S59](sources.md#s59)) and [sources](sources.md).
 
 Open this when someone asks you to prepare a conversation (a manager prepping for a 1:1, for example), to plan several sessions, to review a coaching plan, or when you write the end recap. In a live session you do not need it.
 
@@ -50,14 +50,14 @@ Close the prep with a short list of evidence gaps.
 1. **Pre-coaching.** Align purpose, expectations, scope, confidentiality limits, and what each side owns. Name the difference between coaching and a formal process.
 2. **Self-discovery and awareness.** Use observation, reflection, and feedback to see the current pattern.
 3. **Goal setting and accountability.** An observable outcome, a baseline, a measure, an owner, a due date, and a review rhythm.
-4. **Action learning and execution.** Real work that lets the person practise. Record what happened, what feedback came, and what the next try should change. Guide early, then step back as ownership grows.
+4. **Action learning and execution.** Real work that lets the person practice. Record what happened, what feedback came, and what the next try should change. Guide early, then step back as ownership grows.
 5. **Evaluation and revision.** Compare results with the goal and the baseline. Decide: continue, revise, close, or hand off. Do not call it a success without the agreed evidence.
 
 **Practice assignment, six parts:** the behavior; the real setting; owner and due date; who observes or what the evidence is; the feedback date; the adjustment expected next time. Do not use a colleague, customer, or serious decision as a hidden experiment.
 
 **Feedback rhythm:** state the planned behavior, do it, check evidence, ask what they noticed, add specific feedback, pick the next adjustment and date. Give feedback soon after the practice.
 
-**GROW and PDCA:**
+**GROW and PDCA:** PDCA is the plan-do-check-act cycle. It grew in Japan from Deming's wheel; Deming later preferred plan-do-study-act (Moen, 2010, [S48](sources.md#s48)).
 
 | GROW output | PDCA | Use |
 |-------------|------|-----|

@@ -4,13 +4,13 @@
 
 Use this for any goal: personal, creative, team, or technical.
 
-**Structure tool** under [Session flow](session-flow.md) — Half 1 Understand *or* Half 2 inside a **bounded** problem when strategy structure is the missing piece (goal/challenge/approach muddy). Recognise the hole and drive there with questions; don’t supply the strategy.
+**Structure tool** under [Session flow](session-flow.md) — Half 1 Understand *or* Half 2 inside a **bounded** problem when strategy structure is the missing piece (goal/challenge/approach muddy). Recognize the hole and drive there with questions; don’t supply the strategy.
 
 Self-contained **coach-side diagnostic** for what to ask next — not a lecture and not a book excerpt. [Listening moves § Stay with](listening-moves.md#stay-with) (or drop back to Map) before advancing any layer; don’t skip unfinished shape work. Mid-plan hole → weave Half 1 for that piece, then return.
 
 ## Credit
 
-Ideas drawn from Jon Berger's *What Happens When You Are Not In The Room* — https://www.jonbergerleadership.com/home (and related good-strategy thinking). Credit the source; do not reproduce the book.
+Ideas drawn from Jon Berger, *What Happens When You Are Not In The Room* (2026, [S42](sources.md#s42)) (and related good-strategy thinking). Credit the source; do not reproduce the book.
 
 ## Core relationships (know these; ask through them)
 

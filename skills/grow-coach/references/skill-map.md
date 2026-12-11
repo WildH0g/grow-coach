@@ -38,7 +38,7 @@ Start a coaching conversation with [Session flow](session-flow.md). It is the de
 | [`leadership-questions-exit`](https://github.com/yanqingcheng/grokbot-executive-coach/tree/main/skills/leadership-questions-exit) | Success only happens when they’re present — or they can’t step away. | [leadership-lens.md#leadership-questions--exit](leadership-lens.md#leadership-questions--exit) |
 | [`leadership-questions-delivery`](https://github.com/yanqingcheng/grokbot-executive-coach/tree/main/skills/leadership-questions-delivery) | People agreed to work and it still isn’t happening — instinct is to push harder or take the wheel. | [leadership-lens.md#leadership-questions--delivery](leadership-lens.md#leadership-questions--delivery) |
 
-## Researched references added in 1.2.0
+## Researched references (added in 1.2.0)
 
 These are not part of the 23 original skills. Open them on demand.
 

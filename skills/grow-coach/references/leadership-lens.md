@@ -71,10 +71,11 @@ One question asked. Unsure which set fits? See the [router table](leadership-len
 
 One question asked. Unsure which set fits? See the [router table](leadership-lens.md#leadership-lens-router) at the top.
 
-## Credit
-
-Lens ideas from Jon Berger's *What Happens When You Are Not In The Room* — https://www.jonbergerleadership.com/home (credit only; do not reproduce the book).
-
 ## Stop
 
 You've opened the one section that fits. Don't browse the others in the same beat.
+
+## Credit
+
+Lens ideas from Jon Berger, *What Happens When You Are Not In The Room* (2026, [S42](sources.md#s42)) (credit only; do not reproduce the book).
+

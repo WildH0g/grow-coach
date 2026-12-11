@@ -19,7 +19,7 @@ Open this when you want to see the difference between advising and coaching, or 
 **Goal.** "What would you like to get out of this conversation?" → "Decide if I take the offer." "What would a good decision look like for you?"
 **Reality.** "What do you know about the offer? What are you guessing?" "What matters most to you in the next two years?" "What does staying look like if nothing changes?"
 **Options.** "What are all the ways you could respond to the offer?" "What else?" (Wait.) "What would you do if money were not a limit?" "What is the smallest way to learn more?"
-**Will.** "What will you do first, and by when?" "How sure are you, 1 to 10? What would make it one point higher?" "Who will know?"
+**Will.** Ask one at a time: "What exactly will you do?" "By when?" "How sure are you, 1 to 10?" "What could stop you?" "If that happens, then what will you do?" "Who will know?" "When shall we look at how this went?"
 
 ## Example B: technical lead, releases slip
 
@@ -36,9 +36,9 @@ If the talk turns into a performance case about one named person, stop. That is 
 **Options.** "What could you hand off, and to whom?" "If you say yes to this extra task, what are you saying no to?" "Who could give you a view you do not have?" (A mentor can share experience. The coach asks.)
 **Will.** "What will you do this week?" "What is the obstacle inside you?" "If it appears, then I will…" (their words)
 
-## Example D: the person already knows the answer
+## Example D: the coachee already knows the answer
 
-A person says they know they must end a friendship, a contract, or a team arrangement, and they keep avoiding it. A template will not help here. Ask, gently: "What am I not saying that needs to be said?" "How have I helped to create what I say I do not want?" Stay with the answer. If strong feelings or clinical signs appear, see [pitfalls and scope](pitfalls-and-scope.md#scope-and-safety).
+A coachee says they know they must end a friendship, a contract, or a team arrangement, and they keep avoiding it. A template will not help here. Invite self-inquiry, gently: "What are you not saying that needs to be said?" "How have you helped to create what you say you do not want?" (The self-inquiry questions of Jerry Colonna, *Reboot*, 2019, [S31](sources.md#s31), put here in the second person.) Stay with the answer. If strong feelings or clinical signs appear, see [pitfalls and scope](pitfalls-and-scope.md#scope-and-safety).
 
 ## Mentor mode, done well
 

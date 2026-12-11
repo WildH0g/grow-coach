@@ -17,9 +17,11 @@ by **Yanqing Cheng** (MIT, Copyright (c) 2026 Yanqing Cheng).
 
 ## What changed
 
+- Version 1.3.0 adds citations at the point of each claim. Each named method, model, framework, quote, or figure names its work (author, title, year) and links to a numbered entry in `references/sources.md`. The coach maturity levels are credited to Clutterbuck and Megginson (2011), and the caution on rigid goals to Clutterbuck and Megginson (2009) with David, Clutterbuck and Megginson (2013). It also adds rules for mentor mode, asks the commitment check one question at a time, adds a check-in date, and adds a citation check to `scripts/validate.sh`.
+
 - The source repo has 23 skills. Six local skills merged them. They became one skill (`SKILL.md`) with reference files.
   Version 1.0.0 had five reference files. Version 1.1.0 added the leadership lens and a skill map taken from the source README.
-  Version 1.2.0 adds seven reference files of researched background (see below), extra questions in the question bank, and a bibliography.
+  Version 1.2.0 added nine reference files of researched background (see below), extra questions in the question bank, and a bibliography.
 - `references/skill-map.md` keeps the "when you would reach for it" table and the "How coaching is shaped" note from the source [README](https://github.com/yanqingcheng/grokbot-executive-coach#skills-23). The install steps for the source platform are not kept.
 - Links to the original platform were rewritten as relative links between the reference files.
 - Platform-specific instructions were removed. The text now works for any topic and any coachee.
@@ -28,7 +30,7 @@ by **Yanqing Cheng** (MIT, Copyright (c) 2026 Yanqing Cheng).
 
 ## Skills folded in for version 1.2.0
 
-Version 1.2.0 adds research and three more skills as sources of ideas. Each upstream repository was opened first and its licence read. The text was summarised and rewritten in new words. Where the structure follows an upstream skill closely, its notice is kept below.
+Version 1.2.0 added research and three more skills as sources of ideas. Each upstream repository was opened first and its licence read. The text was summarised and rewritten in new words. Where the structure follows an upstream skill closely, its notice is kept below.
 
 | grow-coach file | Source | Licence |
 |-----------------|--------|---------|
@@ -53,7 +55,7 @@ NOTICE. grow-coach contains ideas and structure derived from the `coaching-frame
 
 ### What was not carried over
 
-Claims in the upstream skills that could not be verified are left out. Examples: that coaching was the number one manager behaviour in every Google survey, that GROW was formalised at McKinsey, and that people follow through three to four times more on self-generated solutions. See [SOURCES.md](SOURCES.md).
+Claims in the upstream skills that could not be verified are left out. Examples: that coaching was the number one manager behavior in every Google survey, that GROW was formalised at McKinsey, and that people follow through three to four times more on self-generated solutions. See [SOURCES.md](SOURCES.md).
 
 ## Research compiled by Dmitry Kostyuk
 

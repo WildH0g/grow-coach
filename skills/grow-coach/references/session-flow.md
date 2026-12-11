@@ -9,7 +9,7 @@ How to run one coaching session, from choosing the subject to closing. The coach
 1. **What’s going on?** — real challenge(s), clear enough that action isn’t guesswork.  
 2. **What are you going to do about it?** — they choose what they’ll do (or honestly amend / pause).
 
-**Judgement** picks tools. Don’t overdo any move.
+**Judgment** picks tools. Don’t overdo any move.
 
 **Half 1 / Half 2 are not a strict dichotomy.** You can start planning an approach (Half 2) and then hit uncertainty, confusion, or a related hole — drop back into Map/Understand for *that* piece, then return. Weave freely; don’t force a one-way gate.
 
@@ -24,7 +24,7 @@ Session
 │   │   ├── Broaden
 │   │   └── Make distinct
 │   └── Understand — shape / structure
-│       ├── Crystallise one thing
+│       ├── Crystallize one thing
 │       │   ├── Stay with
 │       │   ├── Focusing
 │       │   └── Load-bearing hinge
@@ -62,7 +62,7 @@ Track with [Listening moves § Coaching working map](listening-moves.md#coaching
 
 **Done when:** shape clear enough to reason about what to do. You may Understand before Map is finished.
 
-**Crystallise** one thing: [Listening moves § Stay with](listening-moves.md#stay-with) → [Real point § Real point — focusing](real-point.md#real-point--focusing) / [Real point § Real point — load-bearing hinge](real-point.md#real-point--load-bearing-hinge). **NNTD** = relation between two at impasse ([Real point § Real point — trust dance](real-point.md#real-point--trust-dance)) — not more inventory.
+**Crystallize** one thing: [Listening moves § Stay with](listening-moves.md#stay-with) → [Real point § Real point — focusing](real-point.md#real-point--focusing) / [Real point § Real point — load-bearing hinge](real-point.md#real-point--load-bearing-hinge). **NNTD** = relation between two at impasse ([Real point § Real point — trust dance](real-point.md#real-point--trust-dance)) — not more inventory.
 
 | Need | Grab |
 |------|------|
@@ -103,7 +103,7 @@ If planning surfaces fog / a new related hole / referent moves → **weave back*
 
 ## Shape labels (optional)
 
-GROW / STEPPPA = pacing names only.
+GROW / STEPPPA = pacing names only. STEPPPA is Angus McLeod's model (Subject, Target, Emotion, Perception, Plan, Pace, Action/Amend; McLeod, *Performance Coaching*, 2003, [S49](sources.md#s49)).
 
 ## Notes
 
@@ -154,7 +154,3 @@ Mid-session, they realize the locked subject was wrong. Update it and reshape th
 ### Stop
 
 New subject is locked and you're back in Half 1 on it.
-
-## Credit
-
-Strategy ideas: Jon Berger, *What Happens When You Are Not In The Room* — https://www.jonbergerleadership.com/home. The other reference files hold their own credits. See also [CREDITS.md](https://github.com/WildH0g/grow-coach/blob/main/CREDITS.md).

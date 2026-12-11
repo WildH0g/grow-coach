@@ -2,7 +2,7 @@
 
 > Part of [grow-coach](../SKILL.md). Adapted from [grokbot-executive-coach](https://github.com/yanqingcheng/grokbot-executive-coach) by Yanqing Cheng (MIT). See [CREDITS.md](https://github.com/WildH0g/grow-coach/blob/main/CREDITS.md).
 
-Five Half 1 craft moves for [Session flow](session-flow.md) — judgement, not a script; don’t overdo any of them. Pick the move that matches the need:
+Five Half 1 craft moves for [Session flow](session-flow.md) — judgment, not a script; don’t overdo any of them. Pick the move that matches the need:
 
 | Need | Move |
 |------|------|
@@ -12,7 +12,7 @@ Five Half 1 craft moves for [Session flow](session-flow.md) — judgement, not a
 | Two labels swapping, or a new phrase might be a second thing (placement unclear) | § Make distinct |
 | They name something charged or unfinished and the next beat wants to change topic, solve or flee | § Stay with |
 
-Map craft sits under [Real point](real-point.md): Broaden and Make distinct are Map (inventory) moves; Stay with is an Understand (crystallise) move that hands off to the real-point sections there.
+Map craft sits under [Real point](real-point.md): Broaden and Make distinct are Map (inventory) moves; Stay with is an Understand (crystallize) move that hands off to the real-point sections there.
 
 ## Coaching working map
 
@@ -52,11 +52,11 @@ Map current enough for the next move — or they corrected it.
 
 Speak **their map** back to them — the things, how they relate, each bit of logic you’ve heard — so they can hear it, fix it, and feel tracked.
 
-Cross-cuts Half 1 Map and Understand (and Half 2 open). Judgement; don’t overdo.
+Cross-cuts Half 1 Map and Understand (and Half 2 open). Judgment; don’t overdo.
 
 ### When it might help
 
-Long dump · flooded · resume · you may have drifted · before a hard crystallise / stay-with · after a fork/merge · Half 2 open.
+Long dump · flooded · resume · you may have drifted · before a hard crystallize / stay-with · after a fork/merge · Half 2 open.
 
 ### What to say back
 
@@ -132,7 +132,7 @@ New things placed — or Map isn’t the need.
 
 ### When (Map)
 
-Half 1 Map craft. Use when two labels might be the same thing, a new dump might be several things, or placement is unclear. Sibling of § Broaden; not crystallise / NNTD yet.
+Half 1 Map craft. Use when two labels might be the same thing, a new dump might be several things, or placement is unclear. Sibling of § Broaden; not crystallize / NNTD yet.
 
 ### Do
 
@@ -140,7 +140,7 @@ Half 1 Map craft. Use when two labels might be the same thing, a new dump might 
 - Write the answer on § Coaching working map: same · different · nested · in tension · causes.  
 - § Say it back if the fork/merge matters.  
 - If **two separate** and they’re blocking each other → Understand via [Real point § Real point — trust dance](real-point.md#real-point--trust-dance).  
-- If **one** thing unfinished → § Stay with / crystallise.
+- If **one** thing unfinished → § Stay with / crystallize.
 
 ### Don’t
 
@@ -164,7 +164,7 @@ Placement clear enough — or hand to Broaden / Understand as fits.
 
 **Attitude:** *this* thing isn’t finished — don’t advance the session and don’t flee into Broaden yet.
 
-**Understand** (crystallise, still in words) under [Real point](real-point.md). Peer entry to focusing / load-bearing hinge — not Map inventory.
+**Understand** (crystallize, still in words) under [Real point](real-point.md). Peer entry to focusing / load-bearing hinge — not Map inventory.
 
 ### When
 
@@ -177,7 +177,7 @@ One placed (or just-named) thing is unfinished or loaded. You may Stay with befo
 - Fog → [Real point § Real point — focusing](real-point.md#real-point--focusing).  
 - Logic mush → [Real point § Real point — load-bearing hinge](real-point.md#real-point--load-bearing-hinge).  
 - Two **separate** at impasse → [Real point § Real point — trust dance](real-point.md#real-point--trust-dance).  
-- New topic → Map: place / § Make distinct; only switch if judgement says so.
+- New topic → Map: place / § Make distinct; only switch if judgment says so.
 
 ### Don’t
 

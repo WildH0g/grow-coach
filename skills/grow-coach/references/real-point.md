@@ -2,9 +2,11 @@
 
 > Part of [grow-coach](../SKILL.md). Adapted from [grokbot-executive-coach](https://github.com/yanqingcheng/grokbot-executive-coach) by Yanqing Cheng (MIT). See [CREDITS.md](https://github.com/WildH0g/grow-coach/blob/main/CREDITS.md).
 
-**Half 1 craft:** Map + Understand under [Session flow](session-flow.md). Weave freely. Judgement — not a script.
+**Half 1 craft:** Map + Understand under [Session flow](session-flow.md). Weave freely. Judgment — not a script.
 
 Track **things** + logics + relations ([Listening moves § Coaching working map](listening-moves.md#coaching-working-map)). [Listening moves § Say it back](listening-moves.md#say-it-back) when it helps. Drive clarity by **how** you ask; don’t supply answers. If strategy structure is the hole, open [Strategy coaching](strategy-coaching.md).
+
+The tables below repeat the routing tables in [Session flow](session-flow.md#half-1--whats-going-on), so you can use this file on its own. If they ever differ, follow Session flow.
 
 ## Map — inventory
 
@@ -19,7 +21,7 @@ Track **things** + logics + relations ([Listening moves § Coaching working map]
 
 **Done when:** shape clear enough to reason about what to do. May start before Map is finished.
 
-**Crystallise** one thing: [Listening moves § Stay with](listening-moves.md#stay-with) → focusing / load-bearing hinge. **NNTD** = relation at impasse — not inventory.
+**Crystallize** one thing: [Listening moves § Stay with](listening-moves.md#stay-with) → focusing / load-bearing hinge. **NNTD** = relation at impasse — not inventory.
 
 | Situation | Grab |
 |------|------|
@@ -48,7 +50,7 @@ Half 1 / Half 2 are **not one-way**. Mid-plan uncertainty or confusion on someth
 
 Clear important problem ready to lean Half 2 — or they pause.
 
-# Crystallise / impasse sections
+## Crystallize / impasse sections
 
 Detail for the Understand moves in the table above. Pick by situation:
 
@@ -60,9 +62,9 @@ Detail for the Understand moves in the table above. Pick by situation:
 | Still in words, unfinished | [Listening moves § Stay with](listening-moves.md#stay-with) |
 | Map incomplete / placement unclear | [Listening moves § Broaden](listening-moves.md#broaden) / [Listening moves § Make distinct](listening-moves.md#make-distinct) |
 
-## Real point — focusing
+### Real point — focusing
 
-**Understand / crystallise fog:** handle that fits until language sharpens or they mark a shift.
+**Understand / crystallize fog:** handle that fits until language sharpens or they mark a shift.
 
 ### When (vs siblings)
 
@@ -76,7 +78,7 @@ Detail for the Understand moves in the table above. Pick by situation:
 
 ### Spine
 
-Clear space → felt sense → handle → resonate → ask/receive on shift. (Gendlin — credit only.)
+Clear space → felt sense → handle → resonate → ask/receive on shift. (Gendlin, *Focusing*, 1978, [S43](sources.md#s43); credit only.)
 
 ### Don’t
 
@@ -86,15 +88,15 @@ Synonym-peel · options · invent a second thing without placing it on Map.
 
 Sharper claim / shift — or Getting to the real point.
 
-### Credit
+#### Credit
 
-Eugene Gendlin, *Focusing*. Credit only.
+Eugene Gendlin, *Focusing* (1978, [S43](sources.md#s43)). Credit only.
 
-## Real point — load-bearing hinge
+### Real point — load-bearing hinge
 
 Find the **load-bearing hinge** in *their* logic for a **thing already on the map** — if *that* flipped, the conclusion about that thing would.
 
-**Understand / crystallise** — not Map inventory, not NNTD. For two separate things at an impasse → § Real point — trust dance. Double crux may appear *inside* NNTD when two sides disagree on a claim.
+**Understand / crystallize** — not Map inventory, not NNTD. For two separate things at an impasse → § Real point — trust dance. Double crux may appear *inside* NNTD when two sides disagree on a claim.
 
 ### When
 
@@ -123,11 +125,11 @@ Find the **load-bearing hinge** in *their* logic for a **thing already on the ma
 
 Hinge named — or back to Getting to the real point.
 
-### Credit
+#### Credit
 
-Load-bearing belief / crux ideas — CFAR and rationality-community write-ups. Credit only. Distinct from **double crux** as a full disagreement protocol.
+Load-bearing belief / crux ideas — CFAR and rationality-community write-ups (CFAR, "Double Crux", 2016, [S44](sources.md#s44)). Credit only. Distinct from **double crux** as a full disagreement protocol.
 
-## Real point — trust dance
+### Real point — trust dance
 
 **NNTD / Internal Trust Dancing** — **Understand** the relation when the map already has **two things that really are separate and at an impasse**.
 
@@ -167,17 +169,17 @@ Optional **inside**: interpersonal-style **double crux** between the two sides w
 
 Hand to Getting to the real point / [Session flow](session-flow.md) when the impasse has shifted or sides are speakable — or they pause.
 
-### Credit
+#### Credit
 
-- Bruce Ecker et al., *Unlocking the Emotional Brain* — ABC123V.  
-- Malcolm Ocean, NNTD / Internal Trust Dancing — e.g. https://malcolmocean.com/2021/08/internal-trust-dancing-date-scheduling-cancelling/  
+- Ecker, Ticic and Hulley, *Unlocking the Emotional Brain* (2012, [S45](sources.md#s45)) — ABC123V.  
+- Malcolm Ocean, NNTD / Internal Trust Dancing (2021, [S46](sources.md#s46)).  
 Credit only; do not reproduce.
 
 ## Credits (all merged sections)
 
-- Eugene Gendlin, *Focusing* — focusing section.
-- CFAR / rationality-community load-bearing belief and [double crux](https://www.lesswrong.com/w/double-crux) — load-bearing hinge section (and optional inside trust dance).
-- Bruce Ecker et al., *Unlocking the Emotional Brain* (ABC123V) — trust dance section.
-- Malcolm Ocean, Internal Trust Dancing / NNTD — https://malcolmocean.com/2021/08/internal-trust-dancing-date-scheduling-cancelling/ — trust dance section.
+- Eugene Gendlin, *Focusing* (1978, [S43](sources.md#s43)) — focusing section.
+- CFAR / rationality-community load-bearing belief and [double crux](https://www.lesswrong.com/w/double-crux) (2016, [S44](sources.md#s44)) — load-bearing hinge section (and optional inside trust dance).
+- Ecker, Ticic and Hulley, *Unlocking the Emotional Brain* (2012, [S45](sources.md#s45); ABC123V is the label used by the upstream skill) — trust dance section.
+- Malcolm Ocean, Internal Trust Dancing / NNTD (2021, [S46](sources.md#s46)) — trust dance section.
 
 Credit only; none of these works is reproduced.
