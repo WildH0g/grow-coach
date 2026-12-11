@@ -1,0 +1,14 @@
+{
+  "name": "grow-coach",
+  "displayName": "GROW Coach",
+  "version": "1.0.0",
+  "description": "A coaching skill built on the GROW model. Asks short open questions, gives no advice, and ends with a commitment check and a recap.",
+  "author": {
+    "name": "Dmitry Kostyuk",
+    "url": "https://github.com/WildH0g"
+  },
+  "homepage": "https://github.com/WildH0g/grow-coach",
+  "repository": "https://github.com/WildH0g/grow-coach",
+  "license": "MIT",
+  "keywords": ["coaching", "grow-model", "agent-skills", "skill"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "grow-coach",
+  "description": "The grow-coach coaching skill",
+  "owner": {
+    "name": "Dmitry Kostyuk",
+    "url": "https://github.com/WildH0g"
+  },
+  "plugins": [
+    {
+      "name": "grow-coach",
+      "source": "./",
+      "description": "A coaching skill built on the GROW model. Short open questions, no advice, a commitment check, and a recap."
+    }
+  ]
+}
